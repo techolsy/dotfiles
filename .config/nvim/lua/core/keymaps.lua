@@ -1,3 +1,5 @@
+vim.loader.enable()
+
 vim.g.mapleader = ' '
 vim.g.maplocalleader = ' '
 
@@ -20,7 +22,7 @@ vim.keymap.set('n', '<C-l>', ':wincmd l<CR>', opts)
 vim.keymap.set('n', '<C-h>', ':wincmd h<CR>', opts)
 
 -- Toggle FileTree
-vim.keymap.set('n', '<C-n>', ':NvimTreeToggle<CR>', opts)
+vim.keymap.set('n', '<C-n>', ':Neotree toggle<CR>', opts)
 
 -- Buffer keys
 vim.keymap.set('n', '<TAB>', ':BufferNext<CR>', opts)

@@ -16,3 +16,4 @@ vim.o.expandtab = true
 vim.bo.softtabstop = 2
 vim.o.hlsearch = false
 vim.o.completeopt = 'menuone,noselect'
+vim.o.showmode = false
