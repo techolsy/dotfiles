@@ -1,0 +1,7 @@
+require("modules/keybinds")
+require("modules/autostart")
+require("modules/monitors")
+require("modules/envars")
+require("modules/permissions")
+require("modules/config")
+require("modules/input")
